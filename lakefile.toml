@@ -1,0 +1,21 @@
+name = "LawsOfLean"
+defaultTargets = ["LawsOfLean", "Audit"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "LawsOfLean"
+
+[[lean_lib]]
+name = "Audit"
+
+[[lean_exe]]
+name = "report"
+root = "Report"

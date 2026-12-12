@@ -1,0 +1,92 @@
+[
+  {
+    "id": "law04.consul",
+    "group": "Six gaps in the reasoning",
+    "where": "Law 4 · Coriolanus and the election",
+    "title": "Was the election already lost?",
+    "says": "Coriolanus arrived with the Roman aristocracy. The crowd was uneasy. Then he boasted, and he lost. Greene says a shorter speech would certainly have won him the election.",
+    "check": "The entrance alone could have cost him the lead.",
+    "why": "Imagine he starts two votes ahead and ends two behind. In one version the entrance costs him one vote of margin and the speech costs three. Swap those costs and the story still fits. In both versions, the speech hurts him. Of these two versions, only the first gives him a win if he stays silent.",
+    "fix": "Hold the entrance fixed and give him back the entire cost of speaking. He wins exactly when that recovery exceeds his final deficit. The book gives us neither margin."
+  },
+  {
+    "id": "law23.patrons",
+    "group": "Six gaps in the reasoning",
+    "where": "Law 23 · Reversal",
+    "title": "Two patrons, one court",
+    "says": "After recommending a single powerful patron, Greene makes an exception for turbulent times. He says each extra patron reduces the risk if one falls.",
+    "check": "The same change of court can cost you both patrons.",
+    "why": "Fix the fall of one patron. List the remaining possible scenarios and mark those in which someone can still help. A new supporter can have real influence yet cover exactly the cases already covered.",
+    "fix": "If old support remains intact, the risk drops strictly when the newcomer covers at least one previously uncovered case of positive probability. The proof uses equally weighted cases. It needs no independence assumption."
+  },
+  {
+    "id": "law03.ignorance",
+    "group": "Six gaps in the reasoning",
+    "where": "Law 3 · Judgment",
+    "title": "One precaution can cover two surprises",
+    "says": "Greene reasons that someone who has no idea what you intend cannot prepare a defense. The chapter shows how a diversion can send preparation in the wrong direction.",
+    "check": "A cash reserve covers a surprise bill from either of two suppliers.",
+    "why": "A person may have no way to tell which bill is coming. If the reserve is large enough for either one, finding out in advance is optional. This is an illustrative example, separate from the book’s stories.",
+    "fix": "If no feasible plan works for both possible aims, the observer cannot guarantee success in advance. Count a feasible contingency plan as one plan. A lucky guess can still work."
+  },
+  {
+    "id": "law02.loyalty",
+    "group": "Six gaps in the reasoning",
+    "where": "Law 2 · Judgment",
+    "title": "Who starts closer to loyalty?",
+    "says": "Greene expects a former enemy to be more loyal than a friend because the former enemy has more to prove.",
+    "check": "The person who improves more can still finish behind.",
+    "why": "On an illustrative scale the rival goes from 1 to 3, the friend from 4 to 5. Grant the rival twice the gain. The final ranking still favors the friend. Greene also discusses gratitude, resentment and aligned interests, which may affect those starting points.",
+    "fix": "In the additive model, the rival’s extra gain must exceed any initial disadvantage. The comparison isolates the reason given in the opening judgment."
+  },
+  {
+    "id": "pre.camouflage",
+    "group": "Six gaps in the reasoning",
+    "where": "Preface · The supposed nonplayer",
+    "title": "Where do the exceptions go?",
+    "says": "Greene appeals to a shared hunger for power and the frequency of strategic behavior when he treats public professions of innocence as camouflage.",
+    "check": "The only sincere act could be the one you are judging.",
+    "why": "Let a person seek power in as many ordinary acts as you like, then make one sincere public disclaimer. Power seeking can be arbitrarily common in that person’s life and absent from every disclaimer.",
+    "fix": "If public disclaimers outnumber all nonstrategic acts, at least one disclaimer must be strategic. To identify a particular act, look for evidence about that act. The book offers other grounds for suspicion too."
+  },
+  {
+    "id": "law10.influence",
+    "group": "Six gaps in the reasoning",
+    "where": "Law 10 · Napoleon and Talleyrand",
+    "title": "Napoleon without Talleyrand",
+    "says": "Napoleon admired Talleyrand’s manners and sought his company. Greene attributes some of Napoleon’s growing polish to their association.",
+    "check": "How much would Napoleon have changed on his own?",
+    "why": "Admiration and time together make learning plausible. Hold both fixed, along with the observed improvement. One possible history has Napoleon improve just as much without contact. Another has him stay where he started.",
+    "fix": "If his manners would otherwise have stayed the same or deteriorated, the improvement implies a positive contribution. The missing comparison affects the attribution in this anecdote, which is why it is marked minor."
+  },
+  {
+    "id": "x.aretino",
+    "group": "Apparent conflicts",
+    "where": "Laws 23 and 40 · Pietro Aretino",
+    "title": "One writer, two accounts of freedom",
+    "says": "Law 23 credits Aretino’s freedom to his attachment to Charles V. Law 40 credits it to having many patrons. Charles V appears on that list too.",
+    "check": "One main engagement can coexist with several sources of support.",
+    "why": "One passage stresses the cost of pleasing many people. The other stresses the ability to walk away. Someone can concentrate their service and still have alternatives.",
+    "fix": "The model separates whom Aretino serves from who can support him. The accounts conflict only if we force both to count the same relationship at the same time. The model establishes compatibility and leaves the history open."
+  },
+  {
+    "id": "x.attention",
+    "group": "Apparent conflicts",
+    "where": "Laws 6 and 16 · Visibility",
+    "title": "First get noticed. Then disappear.",
+    "says": "Law 6 urges attention. Law 16 recommends a temporary absence and warns that disappearing too early can make people forget you.",
+    "check": "The timing condition is already in the book.",
+    "why": "Give the person a date when they become established. Make them visible before it, absent for one period and visible again immediately afterward. The schedule works for any positive establishment date.",
+    "fix": "Both recommendations can fit the same career. Whether the absence actually raises esteem remains an empirical question."
+  },
+  {
+    "id": "x.goal-and-route",
+    "group": "Apparent conflicts",
+    "where": "Laws 29 and 48 · Planning",
+    "title": "A fixed goal can require a change of plan",
+    "says": "Law 29 recommends planning through to the end. Law 48 favors adaptability. The reversal in Law 29 explicitly allows alternative routes.",
+    "check": "You can plan both routes before you know which one will work.",
+    "why": "Suppose one of two roads will be open and you can see which before you turn. Decide in advance to take the open one. This plan reaches the destination in either case. No single fixed turn does.",
+    "fix": "The model needs information in time to choose. Without that observation the contingent plan may be impossible to carry out."
+  }
+]
